@@ -2,6 +2,9 @@
 
 **Unofficial integration for Xolta Solar battery 🔋☀️**
 
+## DEPRECATION NOTICE!
+Please use this integration instead https://github.com/AThomsen/home-assistant_ebbefos-home-battery
+
 Uses the existing api of the web app as it seems no public api is available.
 
 ## Installation
